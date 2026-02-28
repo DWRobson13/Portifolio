@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Portifólio</title>
 </head>
@@ -10,7 +11,7 @@
    <!-- Cabeçalho -->
     <header>
         <h1>Robson Luis Silva dos Santos</h1>
-        <p>Desenvolvedor | Designer | Profissão</p>
+       
 
         <button class="menu-toggle" >☰</button>
 
@@ -28,14 +29,8 @@
     <section id="sobre">
         <h2>Sobre Mim</h2>
         <p>
-            Olá! <br />Eu sou Robson. <br />Sou estudante de programação, estou
-          estudando para uma transição de carreira para <i>FullStack</i>.
-          <br>Sou uma pessoa que adora aprender e gosta de tecnologia sempre buscando novas aprendizagens. Sempre fui
-          fascinado pela forma como a tecnologia transforma o mundo.
-          Sou uma pessoa comunicativa, e sempre procurando respostas como funciona as coisas. <br>Tenho experiência em
-          manutenção elétrica e eletrônica, sempre procurando resolver problemas e aprender.
-          Hoje estou estudando para uma transição de carreira para programação estudo<i> HTML</i>,<i> CSS</i> e <i>JavaScript</i>.
-          <br>Estou focado em me tornar um desenvolvedor <i>FullStack</i>.
+            Olá! <br />Eu sou Robson. <br />Sou desenvolvedor web em formação, com foco na criação de interfaces modernas, responsivas e funcionais. Possuo conhecimentos em <i> HTML</i>,<i> CSS</i> e <i>JavaScript</i>, aplicando boas práticas de estruturação, validação de formulários e adaptação para dispositivos móveis.<br>Busco constantemente aprimorar minhas habilidades técnicas e acadêmicas, desenvolvendo projetos práticos que unem organização, usabilidade e experiência do usuário. Tenho interesse em evolução contínua e em construir soluções web eficientes e bem estruturadas. 
+          <br>Estou focado em tornar um desenvolvedor <i>FullStack</i>.
         </p>
     </section>
 
@@ -75,23 +70,33 @@
             <li><a href="https://www.devmedia.com.br/certificado/tecnologia/react-native/robson-luis-silva-dos-santos">React-Native</a></li>
             <li><a href="#">Outras habilidades</a></li>
         </ul>
+        <div class="habil">
+        <p><i class="bi bi-check-lg"></i>HTML5(estruturação semântica)</p>
+        <p><i class="bi bi-check-lg"></i>CSS3 (flexbox, Grid, Responcividade)</p>
+        <p><i class="bi bi-check-lg"></i>Media Queres</p>
+        <p><i class="bi bi-check-lg"></i>JavaScript (DOM, eventos validação de formulários)</p>
+        <p><i class="bi bi-check-lg"></i>Criação de layouts responsivos</p>
+        <p><i class="bi bi-check-lg"></i>Organização e boas práticas de códigos</p>
+        <p><i class="bi bi-check-lg"></i>De UX/UI</p>
+        <p><i class="bi bi-check-lg"></i>Versionamento (Git-em desenvolvimento/aprimoramento)</p>
+        </div>
     </section>
 
     <!-- Seção Contato -->
     <section id="contato">
         <h2>Contato</h2>
 
-        <form>
+        <form id="contact-form">
             <label for="nome">Nome:</label><br>
-            <input type="text" id="nome" name="nome"><br><br>
+            <input type="text" name="name" placeholder="Seu nome" required><br><br>
 
             <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email"><br><br>
+            <input type="email" name="email" placeholder="Seu email" required><br><br>
 
             <label for="mensagem">Mensagem:</label><br>
-            <textarea id="mensagem" name="mensagem"></textarea><br><br>
+            <textarea name="mensagem" placeholder="Sua mensagem"></textarea><br><br>
 
-            <button type="submit">Enviar</button>
+            <button type="submit" onclick="botao()">Enviar</button>
         </form>
     </section>
 
