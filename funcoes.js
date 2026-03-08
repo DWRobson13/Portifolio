@@ -29,7 +29,4 @@ form.addEventListener("submit", function(event) {
         form.reset(); // Limpa o formulário após envio
     }
 });
-function botao() {
-        alert("Mensagem enviada com sucesso!");     
-};
 
